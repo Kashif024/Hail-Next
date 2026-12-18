@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="48dp"
+    android:layout_height="48dp">
+
+    <ImageButton
+        android:id="@+id/btn_multiselect"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:background="?attr/actionBarItemBackground"
+        android:contentDescription="@string/tap_to_select"
+        android:scaleType="center"
+        android:src="@drawable/ic_outline_select_all" />
+</FrameLayout>
